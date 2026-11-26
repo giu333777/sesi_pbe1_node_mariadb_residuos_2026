@@ -68,3 +68,4 @@ Sistema desenvolvido para a Prefeitura de Amparo, com o objetivo de monitorar po
 
 ![Resumo de ocorrências](./backend_residuos/docs/resumo.png)
 # sesi_pbe1_node_mariadb_residuos_2026
+# sesi_pbe1_node_mariadb_residuos_2026
