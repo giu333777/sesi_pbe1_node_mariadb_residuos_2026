@@ -30,42 +30,42 @@ Sistema desenvolvido para a Prefeitura de Amparo, com o objetivo de monitorar po
 
 ### Cadastro de usuário
 
-![Cadastro de usuário](./backend_residuos/docs/cadastrar_usuarios.png)
+[Cadastro de usuário](./backend_residuos/docs/cadastrar_usuarios.png)
 
 ### Listagem de usuários
 
-![Listagem de usuários](./backend_residuos/docs/listar_usuarios.png)
+[Listagem de usuários](./backend_residuos/docs/listar_usuarios.png)
 
 ### Alteração de usuário
 
-![Alteração de usuário](./backend_residuos/docs/alterar_usuarios.png)
+[Alteração de usuário](./backend_residuos/docs/alterar_usuarios.png)
 
 ### Exclusão de usuário
 
-![Exclusão de usuário](./backend_residuos/docs/excluir_usuarios.png)
+[Exclusão de usuário](./backend_residuos/docs/excluir_usuarios.png)
 
 ### Login
 
-![Login](./backend_residuos/docs/login.png)
+[login](./backend_residuos/docs/login.png)
 
 ### Cadastro de ocorrência
 
-![Cadastro de ocorrência](./backend_residuos/docs/cadastrar_ocorrencias.png)
+[Cadastro de ocorrência](./backend_residuos/docs/cadastrar_ocorrencias.png)
 
 ### Listagem de ocorrências
 
-![Listagem de ocorrências](./backend_residuos/docs/listar_ocorrencias.png)
+[Listagem de ocorrências](./backend_residuos/docs/listar_ocorrencias.png)
 
 ### Alteração de ocorrência
 
-![Alteração de ocorrência](./backend_residuos/docs/alterar_ocorrencias.png)
+[Alteração de ocorrência](./backend_residuos/docs/alterar_ocorrencias.png)
 
 ### Exclusão de ocorrência
 
-![Exclusão de ocorrência](./backend_residuos/docs/excluir_ocorrencias.png)
+[Exclusão de ocorrência](./backend_residuos/docs/excluir_ocorrencias.png)
 
 ### Resumo de ocorrências tratadas
 
-![Resumo de ocorrências](./backend_residuos/docs/resumo.png)
+[Resumo de ocorrências](./backend_residuos/docs/resumo.png)
 # sesi_pbe1_node_mariadb_residuos_2026
 # sesi_pbe1_node_mariadb_residuos_2026
